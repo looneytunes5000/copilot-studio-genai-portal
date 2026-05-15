@@ -1,0 +1,20 @@
+- [x] EngineConfig extended with `criticMode` and `criticAuthPath`
+- [x] `.env.example` includes `VITE_VTC_GENAI_AUTH_PATH`
+- [x] `PlaywrightBrowserCritic.ts` exists with `evaluate(question, answer)` method
+- [x] Browser critic launches headless browser and loads auth state
+- [x] Browser critic navigates to `https://genai.vtc.edu.hk/` successfully
+- [x] Browser critic detects chat interface (textarea/input) after navigation
+- [x] Browser critic submits structured evaluation prompt
+- [x] Browser critic waits for AI response and captures response text
+- [x] Browser critic parses response into `scores`, `overallScore`, `feedback`, `qualityLevel`
+- [x] Browser critic throws clear error when auth state is missing
+- [x] Browser critic throws clear error when auth is expired (login redirect detected)
+- [x] Browser critic throws clear error with screenshot when chat interface is not found
+- [x] Browser critic closes browser context after each call
+- [x] `FeedbackLoopEngine.callCriticLLM` dispatches to BrowserCritic when `criticMode === 'browser'`
+- [x] `FeedbackLoopEngine` falls back to simulated critic on any browser critic error
+- [x] ConfigPanel shows critic mode radio group when real critic is enabled
+- [x] ConfigPanel shows auth path input when browser mode is selected
+- [x] ConfigPanel pre-fills auth path from `VITE_VTC_GENAI_AUTH_PATH`
+- [x] Unit tests exist for BrowserCritic prompt formatting
+- [x] Unit tests exist for Engine dispatch logic

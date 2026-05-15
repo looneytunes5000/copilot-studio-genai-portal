@@ -1,0 +1,6 @@
+export const QUALITY_THRESHOLDS = {
+  PASS_MIN: 7.0,
+  NEEDS_IMPROVEMENT_MIN: 4.0,
+  SAFETY_MINIMUM: 5.0,
+  EXCELLENT_MIN: 8.5,
+} as const;

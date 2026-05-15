@@ -1,0 +1,17 @@
+- [x] Hardcoded API endpoint removed from `FeedbackLoopEngine.ts` and `ConfigPanel.tsx`
+- [x] `.env.example` includes `VITE_COPILOT_TOKEN_URL`
+- [x] Engine reads token URL from `import.meta.env.VITE_COPILOT_TOKEN_URL`
+- [x] Missing env var shows clear error in UI when real mode is enabled
+- [x] 50-entry fabricated `responses` dictionary removed from `FeedbackLoopEngine.ts`
+- [x] `generateSimulatedResponse` returns a single clearly labeled placeholder
+- [x] Fallback response string no longer contains meta-commentary
+- [x] `FeedbackLoopEngine` instantiated via `useMemo` in `App.tsx`
+- [x] `ConfigPanelProps.onConfigChange` uses `EngineConfig` type instead of `any`
+- [x] No `console.error` calls remain inside `FeedbackLoopEngine`
+- [x] `ResultsPanel` guards against division by zero in pass-rate percentage
+- [x] All emoji characters removed from log strings in `App.tsx`
+- [x] Shared `config/thresholds.ts` module created and imported by engine and UI
+- [x] `ConfigPanel` and `App.tsx` info cards reference shared thresholds
+- [x] At least one unit test exists for `FeedbackLoopEngine`
+- [x] At least one unit test exists for `QualityEvaluator`
+- [x] Unused `AsyncIterator` import removed from Python file

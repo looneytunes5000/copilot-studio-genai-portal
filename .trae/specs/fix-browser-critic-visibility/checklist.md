@@ -1,0 +1,14 @@
+- [ ] EngineConfig has optional `onLog` callback field
+- [ ] FeedbackLoopEngine passes `onLog` to `callCriticLLM`
+- [ ] `callCriticLLM` emits log when `criticMode === 'browser'` but `criticAuthPath` is empty
+- [ ] `callCriticLLM` emits log when browser critic throws error before fallback
+- [ ] `PlaywrightBrowserCritic.evaluate` accepts optional `onLog` and emits stage logs
+- [ ] `PlaywrightBrowserCritic` throws clear error when auth path is empty string
+- [ ] ConfigPanel shows yellow warning alert when browser mode + empty auth path
+- [ ] App critic badge shows "REAL BROWSER" when browser mode is active
+- [ ] App critic badge shows "REAL API" when API mode is active
+- [ ] App startup log shows specific critic mode (BROWSER / API / SIMULATED)
+- [ ] App passes `addLog` to `engine.executeFeedbackLoop` as `onLog`
+- [ ] Unit tests verify `onLog` callback receives browser stage messages
+- [ ] Unit tests verify missing auth path triggers log + fallback
+- [ ] All 22+ tests pass

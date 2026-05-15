@@ -1,0 +1,11 @@
+- [x] Mode badges on app load show "Copilot: REAL API" and "Critic: REAL BROWSER"
+- [x] ConfigPanel does NOT show toggle switches for real copilot or real critic
+- [x] ConfigPanel does NOT show Azure OpenAI API mode radio option
+- [x] ConfigPanel does NOT show API key input field
+- [x] ConfigPanel shows VTC GenAI Browser Auth State Path input
+- [x] ConfigPanel shows env variable setup help for VTC GenAI auth path
+- [x] Clicking Start Feedback Loop uses real Copilot Studio API by default
+- [x] Browser critic (VTC GenAI) is used by default for evaluation
+- [x] All existing tests still pass (24 tests)
+- [x] `npm run build` completes without errors
+- [x] Playwright ESM resolution bug does not recur (dynamic import used in Vite plugin)

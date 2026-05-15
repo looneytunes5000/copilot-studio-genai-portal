@@ -1,0 +1,10 @@
+- [x] `/api/evaluate-browser` no longer returns net::ERR_ABORTED — SSE stream received fully by browser client
+- [x] Browser critic errors (expired auth, playwright failure) send clear error event instead of aborting
+- [x] Node server terminal shows request/reponse logs for `/api/evaluate-browser` calls
+- [x] `VITE_VTC_GENAI_AUTH_PATH` from `.env` is visible as default in Config Panel's "Browser Auth State Path" field
+- [x] Auth path propagates through engine → server plugin correctly
+- [x] After feedback loop completes, UI auto-switches to Results tab showing all results
+- [x] Clicking "Start Feedback Loop" immediately begins processing with Real Copilot without needing to open Configuration tab
+- [x] Progress bar and status alerts show during execution
+- [x] TypeScript compiles without errors
+- [x] npm run build succeeds without errors
